@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Irvine\\ProyectoU4_Simulacion con USB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE22B160-A31F-4C01-92C2-260B000BFCFC}|ProyectoU4_Simulacion con USB\\ProyectoU4_Simulacion con USB.vcxproj|C:\\Irvine\\ProyectoU4_Simulacion con USB\\ProyectoU4_Simulacion con USB\\First.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BE22B160-A31F-4C01-92C2-260B000BFCFC}|ProyectoU4_Simulacion con USB\\ProyectoU4_Simulacion con USB.vcxproj|solutionrelative:ProyectoU4_Simulacion con USB\\First.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "First.asm",
+              "DocumentMoniker": "C:\\Irvine\\ProyectoU4_Simulacion con USB\\ProyectoU4_Simulacion con USB\\First.asm",
+              "RelativeDocumentMoniker": "ProyectoU4_Simulacion con USB\\First.asm",
+              "ToolTip": "C:\\Irvine\\ProyectoU4_Simulacion con USB\\ProyectoU4_Simulacion con USB\\First.asm",
+              "RelativeToolTip": "ProyectoU4_Simulacion con USB\\First.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-28T00:29:11.882Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
